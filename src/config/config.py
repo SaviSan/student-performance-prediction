@@ -1,3 +1,5 @@
+# Configuration settings for the student performance prediction pipeline.
+
 DATA_RAW_PATH = "data/raw/students.csv"
 DATA_CLEAN_PATH = "data/processed/clean_students.csv"
 DATA_FEATURE_PATH = "data/processed/features.csv"
