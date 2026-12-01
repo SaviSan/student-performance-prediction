@@ -4,7 +4,7 @@ from src.train_model import train_model
 from src.evaluate_model import evaluate_model
 from src.run_inference import run_inference
 
-
+# Entry point for the student performance prediction pipeline.
 def main():
 
     preprocess_data()
