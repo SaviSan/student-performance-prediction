@@ -47,3 +47,5 @@ The project uses 200 synthetic student records for educational and demonstration
 Predicted student scores are saved in `outputs/predictions.csv`.
 
 The model has not been validated using real student data.
+
+Tested by: [Savindi]
